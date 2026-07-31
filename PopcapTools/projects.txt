@@ -1,0 +1,5 @@
+randomized
+C:\Users\uhhno\OneDrive\Desktop\PvZ Projects\PvZ Randomized\Debug\properties\resources.xml
+C:\Users\uhhno\OneDrive\Desktop\PvZ Projects\PvZ Randomized\resources
+
+
